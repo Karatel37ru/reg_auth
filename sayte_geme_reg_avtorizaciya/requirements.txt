@@ -1,0 +1,9 @@
+Flask==3.0.3
+Flask-SQLAlchemy==3.0.5
+Flask-Login==0.6.3
+Flask-Mail==0.10.0
+Flask-SocketIO==5.3.6
+APScheduler==3.10.4
+itsdangerous==2.1.2
+eventlet==0.36.1
+gunicorn==22.0.0

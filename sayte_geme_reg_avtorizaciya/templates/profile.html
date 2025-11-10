@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Профиль</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="{{ url_for('index') }}">Главная</a>
+            <a href="{{ url_for('play') }}">Играть</a>
+            <a href="{{ url_for('login') }}">Выход</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Профиль игрока</h2>
+            <p>Имя игрока: <strong>Player1</strong></p>
+            <p>Уровень: 5</p>
+            <p>Золото: 1234</p>
+            <button>Редактировать профиль</button>
+        </div>
+    </main>
+</body>
+</html>

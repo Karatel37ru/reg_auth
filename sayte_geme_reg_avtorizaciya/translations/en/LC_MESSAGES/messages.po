@@ -1,0 +1,26 @@
+msgid "Регистрация"
+msgstr "Register"
+
+msgid "Логин"
+msgstr "Username"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Пароль"
+msgstr "Password"
+
+msgid "Зарегистрироваться"
+msgstr "Sign up"
+
+msgid "Уже есть аккаунт? Войти"
+msgstr "Already have an account? Log in"
+
+msgid "Вход в игру"
+msgstr "Login to the Game"
+
+msgid "Нет аккаунта? Зарегистрироваться"
+msgstr "No account? Register"
+
+msgid "Проверьте спам, если не пришло письмо!"
+msgstr "Check spam if you didn’t receive the email!"
